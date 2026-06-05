@@ -1,0 +1,6 @@
+{
+  "name": "Web Ucapan Ulang Tahun",
+  "description": "Website interaktif untuk merayakan hari ulang tahun pasangan dengan ucapan manis, kuis lucu, galeri foto romantis, dan kejutan kartu ucap.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
